@@ -1,0 +1,17 @@
+LTspice 24.1.5 for Windows
+Circuit: F:\DIPLOMA\DIPLOMA_2\AES_LAB\EXP_3\Exp-3B.net
+Start Time: Sat Aug  9 21:23:43 2025
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = modified trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 5.805 seconds.
+
+Files loaded:
+F:\DIPLOMA\DIPLOMA_2\AES_LAB\EXP_3\Exp-3B.net
+C:\Users\MOHAMMAD TOUSIF\AppData\Local\LTspice\lib\cmp\standard.bjt
+F:\DIPLOMA\DIPLOMA_2\AES_LAB\analog_lab_cam\LM339.sub
+C:\Users\MOHAMMAD TOUSIF\AppData\Local\LTspice\lib\sub\UniversalOpAmp1.lib
+
